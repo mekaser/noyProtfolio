@@ -1,0 +1,61 @@
+// Velo Backend Code (.jsw = backend web module)
+// This runs server-side on Wix - demonstrates backend Velo capabilities
+// Demonstrates: server-side queries, data aggregation, API exposure
+
+import wixData from 'wix-data';
+
+// Get portfolio summary stats for the hero section
+export async function getPortfolioStats() {
+    const [projects, skills, experience] = await Promise.all([
+        wixData.query('Projects').count(),
+        wixData.query('Skills').find(),
+        wixData.query('Experience').find()
+    ]);
+
+    const totalTechSkills = skills.items.reduce(
+        (sum, skill) => sum + (skill.tags ? skill.tags.length : 0), 0
+    );
+
+    const yearsInTech = experience.items.reduce((earliest, exp) => {
+        const year = parseInt(exp.dateRange.split(' ')[0]);
+        return year < earliest ? year : earliest;
+    }, 2024);
+
+    return {
+        projectCount: projects,
+        skillCount: totalTechSkills,
+        yearsInTech: new Date().getFullYear() - yearsInTech
+    };
+}
+
+// Get featured project for hero spotlight
+export async function getFeaturedProject() {
+    const result = await wixData.query('Projects')
+        .eq('featured', true)
+        .limit(1)
+        .find();
+
+    return result.items.length > 0 ? result.items[0] : null;
+}
+
+// Search projects by technology
+export async function searchProjectsByTech(tech) {
+    const results = await wixData.query('Projects')
+        .hasSome('techStack', [tech])
+        .find();
+
+    return results.items;
+}
+
+// Get skills grouped by category for dynamic rendering
+export async function getSkillsGrouped() {
+    const results = await wixData.query('Skills')
+        .ascending('order')
+        .find();
+
+    return results.items.map(item => ({
+        category: item.category,
+        tags: item.tags,
+        icon: item.icon
+    }));
+}

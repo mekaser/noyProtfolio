@@ -1,0 +1,488 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Noy Nayler - Full-Stack Developer Portfolio. CS graduate building AI-powered web applications with Python and TypeScript.">
+  <title>Noy Nayler | Full-Stack Developer</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+  <!-- Navigation -->
+  <nav class="navbar" id="navbar">
+    <div class="nav-container">
+      <a href="#hero" class="nav-logo">NN</a>
+      <button class="nav-toggle" id="navToggle" aria-label="Toggle navigation menu">
+        <span class="hamburger"></span>
+      </button>
+      <ul class="nav-links" id="navLinks">
+        <li><a href="#about">About</a></li>
+        <li><a href="#skills">Skills</a></li>
+        <li><a href="#projects">Projects</a></li>
+        <li><a href="#experience">Experience</a></li>
+        <li><a href="#why-wix">Why Wix</a></li>
+        <li><a href="#contact">Contact</a></li>
+      </ul>
+    </div>
+  </nav>
+
+  <!-- Hero Section -->
+  <section class="hero" id="hero">
+    <div class="hero-bg">
+      <div class="gradient-orb orb-1"></div>
+      <div class="gradient-orb orb-2"></div>
+      <div class="gradient-orb orb-3"></div>
+    </div>
+    <div class="hero-content">
+      <p class="hero-greeting reveal">Hi, I'm</p>
+      <h1 class="hero-name reveal">Noy Nayler</h1>
+      <h2 class="hero-title reveal">Full-Stack Developer</h2>
+      <p class="hero-tagline reveal">From production systems to building them -- CS graduate combining real-world tech experience with modern full-stack and AI-powered development.</p>
+      <div class="hero-cta reveal">
+        <a href="#projects" class="btn btn-primary">View My Work</a>
+        <a href="https://github.com/noynayler" target="_blank" rel="noopener noreferrer" class="btn btn-outline">
+          <svg class="btn-icon" viewBox="0 0 24 24" fill="currentColor"><path d="M12 0c-6.626 0-12 5.373-12 12 0 5.302 3.438 9.8 8.207 11.387.599.111.793-.261.793-.577v-2.234c-3.338.726-4.033-1.416-4.033-1.416-.546-1.387-1.333-1.756-1.333-1.756-1.089-.745.083-.729.083-.729 1.205.084 1.839 1.237 1.839 1.237 1.07 1.834 2.807 1.304 3.492.997.107-.775.418-1.305.762-1.604-2.665-.305-5.467-1.334-5.467-5.931 0-1.311.469-2.381 1.236-3.221-.124-.303-.535-1.524.117-3.176 0 0 1.008-.322 3.301 1.23.957-.266 1.983-.399 3.003-.404 1.02.005 2.047.138 3.006.404 2.291-1.552 3.297-1.23 3.297-1.23.653 1.653.242 2.874.118 3.176.77.84 1.235 1.911 1.235 3.221 0 4.609-2.807 5.624-5.479 5.921.43.372.823 1.102.823 2.222v3.293c0 .319.192.694.801.576 4.765-1.589 8.199-6.086 8.199-11.386 0-6.627-5.373-12-12-12z"/></svg>
+          GitHub
+        </a>
+      </div>
+    </div>
+    <div class="scroll-indicator">
+      <div class="scroll-arrow"></div>
+    </div>
+  </section>
+
+  <main>
+
+    <!-- About Section -->
+    <section class="section about" id="about">
+      <div class="container">
+        <h2 class="section-title reveal">About Me</h2>
+        <div class="about-grid">
+          <div class="about-photo reveal">
+            <div class="photo-placeholder">
+              <span class="photo-initials">NN</span>
+            </div>
+          </div>
+          <div class="about-text">
+            <p class="about-lead reveal">I'm a Computer Science graduate with a unique path into software development -- one that started in the server rooms and command centers of Israel's top tech organizations.</p>
+            <p class="reveal">My journey began as an <strong>Officer at Unit 8200</strong>, where I managed NOC operations and led technical projects. I then spent years at <strong>Check Point</strong>, first as Tier 3 Technical Support diagnosing complex Linux and networking issues in production, then as a Software-Oriented Technical Account Manager collaborating directly with R&D teams on code-level debugging and hotfixes.</p>
+            <p class="reveal">These experiences gave me something most junior developers don't have: a <strong>deep understanding of how production systems actually work</strong> -- what breaks, why it breaks, and how to build software that doesn't.</p>
+            <p class="reveal">Today, I build <strong>full-stack, AI-powered web applications</strong> using React, TypeScript, and Python. I leverage AI tools like Cursor and Copilot in my daily workflow, and I'm passionate about creating intelligent solutions that solve real problems.</p>
+            <div class="about-highlights reveal">
+              <div class="highlight-item">
+                <span class="highlight-number">7+</span>
+                <span class="highlight-label">Years in Tech</span>
+              </div>
+              <div class="highlight-item">
+                <span class="highlight-number">3</span>
+                <span class="highlight-label">Full-Stack Projects</span>
+              </div>
+              <div class="highlight-item">
+                <span class="highlight-number">B.Sc.</span>
+                <span class="highlight-label">Computer Science</span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Skills Section -->
+    <section class="section skills" id="skills">
+      <div class="container">
+        <h2 class="section-title reveal">Skills & Technologies</h2>
+        <p class="section-subtitle reveal">A diverse toolkit built across production environments, academic research, and hands-on project development.</p>
+        <div class="skills-grid">
+
+          <div class="skill-category reveal">
+            <div class="skill-icon">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="16 18 22 12 16 6"></polyline><polyline points="8 6 2 12 8 18"></polyline></svg>
+            </div>
+            <h3>Languages</h3>
+            <div class="skill-tags">
+              <span class="skill-tag">Python</span>
+              <span class="skill-tag">TypeScript</span>
+              <span class="skill-tag">JavaScript</span>
+              <span class="skill-tag">Bash</span>
+              <span class="skill-tag">Java</span>
+            </div>
+          </div>
+
+          <div class="skill-category reveal">
+            <div class="skill-icon">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="2" y="3" width="20" height="14" rx="2" ry="2"></rect><line x1="8" y1="21" x2="16" y2="21"></line><line x1="12" y1="17" x2="12" y2="21"></line></svg>
+            </div>
+            <h3>Frontend</h3>
+            <div class="skill-tags">
+              <span class="skill-tag">React</span>
+              <span class="skill-tag">HTML5</span>
+              <span class="skill-tag">CSS3</span>
+              <span class="skill-tag">Tailwind CSS</span>
+              <span class="skill-tag">Vite</span>
+            </div>
+          </div>
+
+          <div class="skill-category reveal">
+            <div class="skill-icon">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="2" y="2" width="20" height="8" rx="2" ry="2"></rect><rect x="2" y="14" width="20" height="8" rx="2" ry="2"></rect><line x1="6" y1="6" x2="6.01" y2="6"></line><line x1="6" y1="18" x2="6.01" y2="18"></line></svg>
+            </div>
+            <h3>Backend</h3>
+            <div class="skill-tags">
+              <span class="skill-tag">Flask</span>
+              <span class="skill-tag">Node.js</span>
+              <span class="skill-tag">Express</span>
+              <span class="skill-tag">REST APIs</span>
+              <span class="skill-tag">Gunicorn</span>
+            </div>
+          </div>
+
+          <div class="skill-category reveal">
+            <div class="skill-icon">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 2L2 7l10 5 10-5-10-5z"></path><path d="M2 17l10 5 10-5"></path><path d="M2 12l10 5 10-5"></path></svg>
+            </div>
+            <h3>AI / ML</h3>
+            <div class="skill-tags">
+              <span class="skill-tag">Gemini API</span>
+              <span class="skill-tag">PyTorch</span>
+              <span class="skill-tag">Scikit-learn</span>
+              <span class="skill-tag">Prophet</span>
+              <span class="skill-tag">Cursor AI</span>
+            </div>
+          </div>
+
+          <div class="skill-category reveal">
+            <div class="skill-icon">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M18 10h-1.26A8 8 0 1 0 9 20h9a5 5 0 0 0 0-10z"></path></svg>
+            </div>
+            <h3>Cloud & DevOps</h3>
+            <div class="skill-tags">
+              <span class="skill-tag">AWS</span>
+              <span class="skill-tag">Docker</span>
+              <span class="skill-tag">Terraform</span>
+              <span class="skill-tag">GitHub Actions</span>
+              <span class="skill-tag">CI/CD</span>
+            </div>
+          </div>
+
+          <div class="skill-category reveal">
+            <div class="skill-icon">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><ellipse cx="12" cy="5" rx="9" ry="3"></ellipse><path d="M21 12c0 1.66-4 3-9 3s-9-1.34-9-3"></path><path d="M3 5v14c0 1.66 4 3 9 3s9-1.34 9-3V5"></path></svg>
+            </div>
+            <h3>Databases</h3>
+            <div class="skill-tags">
+              <span class="skill-tag">PostgreSQL</span>
+              <span class="skill-tag">MongoDB</span>
+              <span class="skill-tag">MySQL</span>
+              <span class="skill-tag">Supabase</span>
+            </div>
+          </div>
+
+          <div class="skill-category reveal">
+            <div class="skill-icon">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="4" y="4" width="16" height="16" rx="2" ry="2"></rect><rect x="9" y="9" width="6" height="6"></rect><line x1="9" y1="1" x2="9" y2="4"></line><line x1="15" y1="1" x2="15" y2="4"></line><line x1="9" y1="20" x2="9" y2="23"></line><line x1="15" y1="20" x2="15" y2="23"></line><line x1="20" y1="9" x2="23" y2="9"></line><line x1="20" y1="14" x2="23" y2="14"></line><line x1="1" y1="9" x2="4" y2="9"></line><line x1="1" y1="14" x2="4" y2="14"></line></svg>
+            </div>
+            <h3>Systems</h3>
+            <div class="skill-tags">
+              <span class="skill-tag">Linux</span>
+              <span class="skill-tag">Networking</span>
+              <span class="skill-tag">Git</span>
+              <span class="skill-tag">VMware</span>
+            </div>
+          </div>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- Projects Section -->
+    <section class="section projects" id="projects">
+      <div class="container">
+        <h2 class="section-title reveal">Featured Projects</h2>
+        <p class="section-subtitle reveal">End-to-end applications I designed, built, and deployed -- from architecture to production.</p>
+
+        <!-- Project 1: Findy -->
+        <article class="project-card reveal">
+          <div class="project-badge">Featured</div>
+          <div class="project-content">
+            <div class="project-header">
+              <h3 class="project-name">Findy</h3>
+              <p class="project-subtitle">AI-Powered Career Matching Platform</p>
+            </div>
+            <p class="project-description">A full-stack web application that aggregates tech job postings from multiple ATS platforms (Greenhouse, Lever, Workday, Comeet) and uses Google Gemini AI to semantically match candidates with opportunities. Features intelligent CV analysis with scoring and personalized improvement suggestions.</p>
+            <div class="project-highlights">
+              <div class="highlight">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" class="highlight-icon"><polyline points="20 6 9 17 4 12"></polyline></svg>
+                <span>LLM-based semantic matching with 0-100 scoring system</span>
+              </div>
+              <div class="highlight">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" class="highlight-icon"><polyline points="20 6 9 17 4 12"></polyline></svg>
+                <span>Read-through caching strategy reducing redundant AI calls</span>
+              </div>
+              <div class="highlight">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" class="highlight-icon"><polyline points="20 6 9 17 4 12"></polyline></svg>
+                <span>CI/CD pipeline with Ruff, Pytest, and TypeScript checks</span>
+              </div>
+              <div class="highlight">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" class="highlight-icon"><polyline points="20 6 9 17 4 12"></polyline></svg>
+                <span>Production deployed with zero-downtime rolling updates</span>
+              </div>
+            </div>
+            <div class="project-tech">
+              <span class="tech-tag">React 18</span>
+              <span class="tech-tag">TypeScript</span>
+              <span class="tech-tag">Python Flask</span>
+              <span class="tech-tag">PostgreSQL</span>
+              <span class="tech-tag">Gemini AI</span>
+              <span class="tech-tag">Docker</span>
+              <span class="tech-tag">GitHub Actions</span>
+              <span class="tech-tag">Vite</span>
+              <span class="tech-tag">Tailwind CSS</span>
+            </div>
+            <div class="project-links">
+              <a href="https://findy-7x1b.onrender.com/" target="_blank" rel="noopener noreferrer" class="btn btn-primary btn-sm">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" class="btn-icon"><path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"></path><polyline points="15 3 21 3 21 9"></polyline><line x1="10" y1="14" x2="21" y2="3"></line></svg>
+                Live Demo
+              </a>
+              <a href="https://github.com/noynayler/findy" target="_blank" rel="noopener noreferrer" class="btn btn-outline btn-sm">
+                <svg class="btn-icon" viewBox="0 0 24 24" fill="currentColor"><path d="M12 0c-6.626 0-12 5.373-12 12 0 5.302 3.438 9.8 8.207 11.387.599.111.793-.261.793-.577v-2.234c-3.338.726-4.033-1.416-4.033-1.416-.546-1.387-1.333-1.756-1.333-1.756-1.089-.745.083-.729.083-.729 1.205.084 1.839 1.237 1.839 1.237 1.07 1.834 2.807 1.304 3.492.997.107-.775.418-1.305.762-1.604-2.665-.305-5.467-1.334-5.467-5.931 0-1.311.469-2.381 1.236-3.221-.124-.303-.535-1.524.117-3.176 0 0 1.008-.322 3.301 1.23.957-.266 1.983-.399 3.003-.404 1.02.005 2.047.138 3.006.404 2.291-1.552 3.297-1.23 3.297-1.23.653 1.653.242 2.874.118 3.176.77.84 1.235 1.911 1.235 3.221 0 4.609-2.807 5.624-5.479 5.921.43.372.823 1.102.823 2.222v3.293c0 .319.192.694.801.576 4.765-1.589 8.199-6.086 8.199-11.386 0-6.627-5.373-12-12-12z"/></svg>
+                Source Code
+              </a>
+            </div>
+          </div>
+        </article>
+
+        <!-- Project 2: Cloud Project -->
+        <article class="project-card reveal">
+          <div class="project-content">
+            <div class="project-header">
+              <h3 class="project-name">Cloud Recipe App</h3>
+              <p class="project-subtitle">AWS Infrastructure-as-Code Deployment</p>
+            </div>
+            <p class="project-description">A full-stack recipe management application with a complete AWS cloud infrastructure provisioned entirely through Terraform. Demonstrates scalable architecture design with load balancing, auto-scaling, and high availability -- all defined as code.</p>
+            <div class="project-highlights">
+              <div class="highlight">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" class="highlight-icon"><polyline points="20 6 9 17 4 12"></polyline></svg>
+                <span>Complete AWS infrastructure: VPC, EC2, RDS, ELB, ASG, S3</span>
+              </div>
+              <div class="highlight">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" class="highlight-icon"><polyline points="20 6 9 17 4 12"></polyline></svg>
+                <span>Infrastructure-as-Code with Terraform (HCL)</span>
+              </div>
+              <div class="highlight">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" class="highlight-icon"><polyline points="20 6 9 17 4 12"></polyline></svg>
+                <span>Highly available architecture with load balancing and failover</span>
+              </div>
+              <div class="highlight">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" class="highlight-icon"><polyline points="20 6 9 17 4 12"></polyline></svg>
+                <span>168 commits reflecting iterative, production-grade development</span>
+              </div>
+            </div>
+            <div class="project-tech">
+              <span class="tech-tag">React</span>
+              <span class="tech-tag">Node.js</span>
+              <span class="tech-tag">Express</span>
+              <span class="tech-tag">MySQL</span>
+              <span class="tech-tag">AWS</span>
+              <span class="tech-tag">Terraform</span>
+              <span class="tech-tag">Docker</span>
+              <span class="tech-tag">S3</span>
+            </div>
+            <div class="project-links">
+              <a href="https://github.com/noynayler/cloud_project" target="_blank" rel="noopener noreferrer" class="btn btn-outline btn-sm">
+                <svg class="btn-icon" viewBox="0 0 24 24" fill="currentColor"><path d="M12 0c-6.626 0-12 5.373-12 12 0 5.302 3.438 9.8 8.207 11.387.599.111.793-.261.793-.577v-2.234c-3.338.726-4.033-1.416-4.033-1.416-.546-1.387-1.333-1.756-1.333-1.756-1.089-.745.083-.729.083-.729 1.205.084 1.839 1.237 1.839 1.237 1.07 1.834 2.807 1.304 3.492.997.107-.775.418-1.305.762-1.604-2.665-.305-5.467-1.334-5.467-5.931 0-1.311.469-2.381 1.236-3.221-.124-.303-.535-1.524.117-3.176 0 0 1.008-.322 3.301 1.23.957-.266 1.983-.399 3.003-.404 1.02.005 2.047.138 3.006.404 2.291-1.552 3.297-1.23 3.297-1.23.653 1.653.242 2.874.118 3.176.77.84 1.235 1.911 1.235 3.221 0 4.609-2.807 5.624-5.479 5.921.43.372.823 1.102.823 2.222v3.293c0 .319.192.694.801.576 4.765-1.589 8.199-6.086 8.199-11.386 0-6.627-5.373-12-12-12z"/></svg>
+                Source Code
+              </a>
+            </div>
+          </div>
+        </article>
+
+        <!-- Project 3: Smarket -->
+        <article class="project-card reveal">
+          <div class="project-content">
+            <div class="project-header">
+              <h3 class="project-name">Smarket</h3>
+              <p class="project-subtitle">ML-Powered Price Prediction Platform</p>
+            </div>
+            <p class="project-description">An intelligent grocery market analysis platform that uses machine learning for price forecasting. Features automated weekly data collection via web scraping, time-series prediction models, and interactive visualizations to help consumers make informed purchasing decisions.</p>
+            <div class="project-highlights">
+              <div class="highlight">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" class="highlight-icon"><polyline points="20 6 9 17 4 12"></polyline></svg>
+                <span>Prophet time-series forecasting with seasonal decomposition</span>
+              </div>
+              <div class="highlight">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" class="highlight-icon"><polyline points="20 6 9 17 4 12"></polyline></svg>
+                <span>Automated data collection using Selenium and BeautifulSoup</span>
+              </div>
+              <div class="highlight">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" class="highlight-icon"><polyline points="20 6 9 17 4 12"></polyline></svg>
+                <span>Product correlation visualization using t-SNE dimensionality reduction</span>
+              </div>
+              <div class="highlight">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" class="highlight-icon"><polyline points="20 6 9 17 4 12"></polyline></svg>
+                <span>REST API architecture with real-time predictions</span>
+              </div>
+            </div>
+            <div class="project-tech">
+              <span class="tech-tag">Python</span>
+              <span class="tech-tag">Flask</span>
+              <span class="tech-tag">MongoDB</span>
+              <span class="tech-tag">PyTorch</span>
+              <span class="tech-tag">Scikit-learn</span>
+              <span class="tech-tag">Selenium</span>
+              <span class="tech-tag">Docker</span>
+            </div>
+            <div class="project-links">
+              <a href="https://github.com/noynayler/PricePredictionWebApp" target="_blank" rel="noopener noreferrer" class="btn btn-outline btn-sm">
+                <svg class="btn-icon" viewBox="0 0 24 24" fill="currentColor"><path d="M12 0c-6.626 0-12 5.373-12 12 0 5.302 3.438 9.8 8.207 11.387.599.111.793-.261.793-.577v-2.234c-3.338.726-4.033-1.416-4.033-1.416-.546-1.387-1.333-1.756-1.333-1.756-1.089-.745.083-.729.083-.729 1.205.084 1.839 1.237 1.839 1.237 1.07 1.834 2.807 1.304 3.492.997.107-.775.418-1.305.762-1.604-2.665-.305-5.467-1.334-5.467-5.931 0-1.311.469-2.381 1.236-3.221-.124-.303-.535-1.524.117-3.176 0 0 1.008-.322 3.301 1.23.957-.266 1.983-.399 3.003-.404 1.02.005 2.047.138 3.006.404 2.291-1.552 3.297-1.23 3.297-1.23.653 1.653.242 2.874.118 3.176.77.84 1.235 1.911 1.235 3.221 0 4.609-2.807 5.624-5.479 5.921.43.372.823 1.102.823 2.222v3.293c0 .319.192.694.801.576 4.765-1.589 8.199-6.086 8.199-11.386 0-6.627-5.373-12-12-12z"/></svg>
+                Source Code
+              </a>
+            </div>
+          </div>
+        </article>
+
+      </div>
+    </section>
+
+    <!-- Experience Timeline Section -->
+    <section class="section experience" id="experience">
+      <div class="container">
+        <h2 class="section-title reveal">My Journey</h2>
+        <p class="section-subtitle reveal">A deliberate path from understanding production systems to building them.</p>
+        <div class="timeline">
+
+          <div class="timeline-item reveal">
+            <div class="timeline-marker"></div>
+            <div class="timeline-content">
+              <span class="timeline-date">2014 - 2018</span>
+              <h3>Officer -- NOC & Project Manager</h3>
+              <p class="timeline-org">Unit 8200, Israeli Defense Forces</p>
+              <p>Led technical operations and project management in one of the world's most elite technology units. Built a foundation of discipline, leadership, and systems-level thinking.</p>
+            </div>
+          </div>
+
+          <div class="timeline-item reveal">
+            <div class="timeline-marker"></div>
+            <div class="timeline-content">
+              <span class="timeline-date">2019 - 2021</span>
+              <h3>Technical Support Tier 3</h3>
+              <p class="timeline-org">Check Point Software Technologies</p>
+              <p>Diagnosed complex Linux OS and networking issues in production environments. Built VMware replication environments to reproduce and validate solutions. Gained deep understanding of distributed systems.</p>
+            </div>
+          </div>
+
+          <div class="timeline-item reveal">
+            <div class="timeline-marker"></div>
+            <div class="timeline-content">
+              <span class="timeline-date">2021 - Present</span>
+              <h3>Software-Oriented Technical Account Manager</h3>
+              <p class="timeline-org">Check Point Software Technologies</p>
+              <p>Developed Python and Bash automation scripts. Worked with backend systems and APIs in Linux-based production environments. Participated in code-level debugging and hotfix implementation with R&D teams.</p>
+            </div>
+          </div>
+
+          <div class="timeline-item reveal">
+            <div class="timeline-marker"></div>
+            <div class="timeline-content">
+              <span class="timeline-date">2022 - 2024</span>
+              <h3>B.Sc. Computer Science</h3>
+              <p class="timeline-org">The College of Management</p>
+              <p>Completed degree while working full-time. Formalized my software engineering knowledge and built the theoretical foundation for modern development practices.</p>
+            </div>
+          </div>
+
+          <div class="timeline-item timeline-item-current reveal">
+            <div class="timeline-marker timeline-marker-pulse"></div>
+            <div class="timeline-content">
+              <span class="timeline-date">2024 - Present</span>
+              <h3>Full-Stack & AI Developer</h3>
+              <p class="timeline-org">Independent Projects</p>
+              <p>Building production-grade applications combining React, TypeScript, Python, AI/ML, and cloud infrastructure. Shipping real products with CI/CD pipelines and production deployments.</p>
+            </div>
+          </div>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- Why Wix Section -->
+    <section class="section why-wix" id="why-wix">
+      <div class="container">
+        <h2 class="section-title reveal">Why Wix KickstartX</h2>
+        <div class="why-wix-content">
+          <div class="why-wix-statement reveal">
+            <blockquote>
+              "After years of working in production environments, debugging complex systems, and collaborating with R&D teams, I made a deliberate choice to move to the building side of software. I don't just want to support products -- I want to create them."
+            </blockquote>
+          </div>
+          <div class="why-wix-grid">
+            <div class="why-card reveal">
+              <div class="why-card-icon">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 2L2 7l10 5 10-5-10-5z"></path><path d="M2 17l10 5 10-5"></path><path d="M2 12l10 5 10-5"></path></svg>
+              </div>
+              <h3>Engineering at Scale</h3>
+              <p>Wix operates 2,000+ microservices serving hundreds of millions of users. I'm drawn to the challenge of building software that works at this scale -- and my production systems background means I understand what that truly demands.</p>
+            </div>
+            <div class="why-card reveal">
+              <div class="why-card-icon">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2"></path><circle cx="9" cy="7" r="4"></circle><path d="M23 21v-2a4 4 0 0 0-3-3.87"></path><path d="M16 3.13a4 4 0 0 1 0 7.75"></path></svg>
+              </div>
+              <h3>Ownership & Freedom</h3>
+              <p>Wix's culture of ownership and freedom resonates deeply with me. Having worked in environments where I was trusted to debug production systems and collaborate with R&D, I thrive when given responsibility and autonomy.</p>
+            </div>
+            <div class="why-card reveal">
+              <div class="why-card-icon">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="10"></circle><line x1="12" y1="8" x2="12" y2="12"></line><line x1="12" y1="16" x2="12.01" y2="16"></line></svg>
+              </div>
+              <h3>Continuous Growth</h3>
+              <p>The KickstartX program's structure -- guilds, 20% learning time, mentorship -- is exactly the environment where I can accelerate my transition from someone who understands systems to someone who builds them at the highest level.</p>
+            </div>
+            <div class="why-card reveal">
+              <div class="why-card-icon">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"></polygon></svg>
+              </div>
+              <h3>What I Bring</h3>
+              <p>I bring a rare combination: production systems intuition from 8200 and Check Point, a fresh CS perspective, hands-on AI-native development workflow, and the drive to build impactful software at scale.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- Contact / Footer -->
+  <footer class="footer" id="contact">
+    <div class="container">
+      <h2 class="section-title reveal">Let's Connect</h2>
+      <p class="section-subtitle reveal">I'm excited about the opportunity to grow as an engineer at Wix. Let's talk.</p>
+      <div class="contact-links reveal">
+        <a href="mailto:naylernoy@gmail.com" class="contact-link">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"></path><polyline points="22,6 12,13 2,6"></polyline></svg>
+          <span>naylernoy@gmail.com</span>
+        </a>
+        <a href="tel:+972545814707" class="contact-link">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"></path></svg>
+          <span>054-581-4707</span>
+        </a>
+        <a href="https://github.com/noynayler" target="_blank" rel="noopener noreferrer" class="contact-link">
+          <svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 0c-6.626 0-12 5.373-12 12 0 5.302 3.438 9.8 8.207 11.387.599.111.793-.261.793-.577v-2.234c-3.338.726-4.033-1.416-4.033-1.416-.546-1.387-1.333-1.756-1.333-1.756-1.089-.745.083-.729.083-.729 1.205.084 1.839 1.237 1.839 1.237 1.07 1.834 2.807 1.304 3.492.997.107-.775.418-1.305.762-1.604-2.665-.305-5.467-1.334-5.467-5.931 0-1.311.469-2.381 1.236-3.221-.124-.303-.535-1.524.117-3.176 0 0 1.008-.322 3.301 1.23.957-.266 1.983-.399 3.003-.404 1.02.005 2.047.138 3.006.404 2.291-1.552 3.297-1.23 3.297-1.23.653 1.653.242 2.874.118 3.176.77.84 1.235 1.911 1.235 3.221 0 4.609-2.807 5.624-5.479 5.921.43.372.823 1.102.823 2.222v3.293c0 .319.192.694.801.576 4.765-1.589 8.199-6.086 8.199-11.386 0-6.627-5.373-12-12-12z"/></svg>
+          <span>GitHub</span>
+        </a>
+        <a href="https://linkedin.com/in/noy-nayler" target="_blank" rel="noopener noreferrer" class="contact-link">
+          <svg viewBox="0 0 24 24" fill="currentColor"><path d="M20.447 20.452h-3.554v-5.569c0-1.328-.027-3.037-1.852-3.037-1.853 0-2.136 1.445-2.136 2.939v5.667H9.351V9h3.414v1.561h.046c.477-.9 1.637-1.85 3.37-1.85 3.601 0 4.267 2.37 4.267 5.455v6.286zM5.337 7.433c-1.144 0-2.063-.926-2.063-2.065 0-1.138.92-2.063 2.063-2.063 1.14 0 2.064.925 2.064 2.063 0 1.139-.925 2.065-2.064 2.065zm1.782 13.019H3.555V9h3.564v11.452zM22.225 0H1.771C.792 0 0 .774 0 1.729v20.542C0 23.227.792 24 1.771 24h20.451C23.2 24 24 23.227 24 22.271V1.729C24 .774 23.2 0 22.222 0h.003z"/></svg>
+          <span>LinkedIn</span>
+        </a>
+      </div>
+      <div class="footer-bottom">
+        <p>Designed & Built by Noy Nayler - 2026</p>
+      </div>
+    </div>
+  </footer>
+
+  <script src="js/main.js"></script>
+</body>
+</html>
